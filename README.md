@@ -2,7 +2,7 @@
 
 Portafolio personal desarrollado con React, Vite y Tailwind CSS.
 
-🔗 **En vivo:** https://bryangarcia.vercel.app
+🔗 **En vivo:** https://[byg-dev.vercel.app](https://byg-dev.vercel.app/)
 
 ## Stack
 
